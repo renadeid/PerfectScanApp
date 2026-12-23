@@ -8,6 +8,12 @@ equipment, paper, supplies, maintenance, utilities, other).
 
 Built with Next.js (App Router, TypeScript) and Postgres.
 
+![Dashboard with sample data](docs/dashboard.png)
+
+*Screenshot uses sample data.*
+
+> **Note:** the app has no sign-in yet. Add authentication before you deploy it with real payroll data.
+
 ## Project structure
 
 ```
@@ -44,8 +50,7 @@ for local dev. In production on Vercel, see below.
 
 ## 2. Deploying on Vercel
 
-1. **Push this repository to GitHub** (see the next section if you need
-   help with that), then in the Vercel dashboard: **Add New… → Project**
+1. **Push this repository to GitHub**, then in the Vercel dashboard: **Add New… → Project**
    and import the repo. Vercel auto-detects Next.js — no build settings
    to change.
 2. **Add a Postgres database.** In your new Vercel project: **Storage →
@@ -74,16 +79,4 @@ for local dev. In production on Vercel, see below.
 That's the only one — there are no API keys or secrets beyond the
 database connection string.
 
-## 3. Pushing to GitHub
-
-```bash
-git init
-git add .
-git commit -m "Initial commit"
-git branch -M main
-git remote add origin https://github.com/<your-username>/<repo-name>.git
-git push -u origin main
-```
-
-(Create the empty repository on GitHub first — github.com/new — without
-a README/.gitignore, since this project already has both.)
+Designed and built by [Renad Eid](https://github.com/renadeid).
